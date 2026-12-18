@@ -35,332 +35,48 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+```
+code for ss 1:
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Event Registration</title>
+<div style="width: 360px; height: 640px; padding: 10px; transform: rotate(180deg); transform-origin: 0 0; background-image: url(https://via.placeholder.com/360x640); flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: inline-flex"></div>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+code for ss 2:
 
-body {
-    background: #f3f4ff;
-    color: #202044;
-}
-
-header {
-    background: #211b50;
-    color: white;
-    padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-header h2 {
-    font-size: 25px;
-}
-
-header a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-}
-
-.hero {
-    background: linear-gradient(120deg, #211b50, #6255cf);
-    color: white;
-    text-align: center;
-    padding: 85px 20px;
-}
-
-.hero h1 {
-    font-size: 44px;
-    margin-bottom: 18px;
-}
-
-.hero p {
-    font-size: 17px;
-    line-height: 1.7;
-}
-
-.hero button {
-    margin-top: 25px;
-    padding: 14px 30px;
-    background: #ffcc70;
-    border: none;
-    border-radius: 7px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.container {
-    max-width: 950px;
-    margin: 45px auto;
-    padding: 20px;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 25px;
-    font-size: 29px;
-}
-
-.events {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    margin-bottom: 50px;
-}
-
-.event-card {
-    background: white;
-    border-radius: 12px;
-    padding: 25px;
-    box-shadow: 0 5px 18px rgba(0,0,0,.08);
-}
-
-.event-card h3 {
-    color: #5546bd;
-    margin: 12px 0;
-}
-
-.event-card p {
-    color: #666;
-    line-height: 1.6;
-}
-
-.event-icon {
-    font-size: 35px;
-}
-
-.form-box {
-    background: white;
-    max-width: 600px;
-    margin: auto;
-    padding: 35px;
-    border-radius: 14px;
-    box-shadow: 0 5px 25px rgba(0,0,0,.08);
-}
-
-.form-box h2 {
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-label {
-    display: block;
-    margin: 14px 0 7px;
-    font-weight: bold;
-}
-
-input, select {
-    width: 100%;
-    padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.register-btn {
-    width: 100%;
-    margin-top: 25px;
-    padding: 14px;
-    border: none;
-    border-radius: 6px;
-    background: #5546bd;
-    color: white;
-    font-size: 17px;
-    cursor: pointer;
-}
-
-.register-btn:hover {
-    background: #382c91;
-}
-
-#message {
-    text-align: center;
-    margin-top: 20px;
-    color: green;
-    font-weight: bold;
-}
-
-footer {
-    background: #211b50;
-    color: white;
-    text-align: center;
-    padding: 22px;
-    margin-top: 50px;
-}
-
-@media(max-width:600px) {
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .form-box {
-        padding: 22px;
-    }
-}
-</style>
-</head>
-
-<body>
-
-<header>
-    <h2>Eventify</h2>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#events">Events</a>
-        <a href="#register">Register</a>
-    </nav>
-</header>
-
-<section class="hero" id="home">
-    <h1>Discover. Connect. Celebrate.</h1>
-    <p>
-        Join exciting events, meet new people and explore
-        amazing opportunities.<br>
-        Register today and be part of the experience!
-    </p>
-    <button onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">
-        Register Now
-    </button>
-</section>
-
-<div class="container" id="events">
-
-    <h2 class="section-title">Our Upcoming Events</h2>
-
-    <div class="events">
-
-        <div class="event-card">
-            <div class="event-icon">💻</div>
-            <h3>Tech Conference</h3>
-            <p>Explore modern technology, AI and future innovations.</p>
-            <p><b>Date:</b> January 15, 2027</p>
-        </div>
-
-        <div class="event-card">
-            <div class="event-icon">🎨</div>
-            <h3>Creative Workshop</h3>
-            <p>Learn creative design, UI/UX and digital skills.</p>
-            <p><b>Date:</b> January 20, 2027</p>
-        </div>
-
-        <div class="event-card">
-            <div class="event-icon">🚀</div>
-            <h3>Startup Meetup</h3>
-            <p>Connect with entrepreneurs and share new ideas.</p>
-            <p><b>Date:</b> January 25, 2027</p>
-        </div>
-
-    </div>
-
-    <section id="register">
-        <div class="form-box">
-            <h2>Event Registration Form</h2>
-
-            <form id="registrationForm">
-
-                <label for="name">Full Name</label>
-                <input type="text" id="name" placeholder="Enter your name" required>
-
-                <label for="email">Email Address</label>
-                <input type="email" id="email" placeholder="Enter your email" required>
-
-                <label for="phone">Phone Number</label>
-                <input type="tel" id="phone"
-                       placeholder="Enter 10-digit phone number"
-                       pattern="[0-9]{10}" required>
-
-                <label for="event">Select Event</label>
-                <select id="event" required>
-                    <option value="">Choose an event</option>
-                    <option>Tech Conference</option>
-                    <option>Creative Workshop</option>
-                    <option>Startup Meetup</option>
-                </select>
-
-                <button type="submit" class="register-btn">
-                    Submit Registration
-                </button>
-
-            </form>
-
-            <p id="message"></p>
-        </div>
-    </section>
-
+<div style="width: 360px; height: 640px; position: relative; background-image: url(https://via.placeholder.com/360x640)">
+  <div style="width: 90px; height: 33px; left: 35px; top: 93px; position: absolute; background: #FB6E6E; border: 1px black solid"></div>
+  <div style="width: 138px; height: 43px; left: 27px; top: 99px; position: absolute; color: black; font-size: 18px; font-family: Itim; font-weight: 400; word-wrap: break-word">     EVENTS</div>
+  <div style="width: 188px; height: 236px; left: 71px; top: 186px; position: absolute; background: #D681DD"></div>
+  <div style="width: 184px; height: 229px; left: 98px; top: 192px; position: absolute; color: black; font-size: 14px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word"> SOLO SINGING<br/>   <br/>DANCING <br/><br/>FASHION WALK <br/><br/>HERO & HEROINE DAY<br/><br/>RETRO DAY <br/><br/>SPORTS EVENTS<br/><br/>TRACK EVENTS</div>
 </div>
 
-<footer>
-    <p>© 2026 Eventify | Event Registration Website</p>
-    <p>Designed and Developed for Exercise 09</p>
-</footer>
+code for ss 3:
 
-<script>
-document.getElementById("registrationForm")
-.addEventListener("submit", function(e) {
+<div style="width: 360px; height: 640px; position: relative; background-image: url(https://via.placeholder.com/360x640)">
+  <div style="width: 314px; height: 99px; left: 24px; top: 41px; position: absolute"><span style="color: #ABF1CB; font-size: 14px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">    </span><span style="color: black; font-size: 20px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">EVENT REGISTRATION<br/></span><span style="color: #ABF1CB; font-size: 14px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word"><br/><br/><br/></span><span style="color: black; font-size: 20px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">FORM :</span><span style="color: #ABF1CB; font-size: 14px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">  </span></div>
+  <div style="width: 131px; height: 32px; left: 84px; top: 184px; position: absolute; background: #A53030"></div>
+  <div style="width: 131px; height: 29px; left: 84px; top: 254px; position: absolute; background: #3C10B7"></div>
+  <div style="width: 136px; height: 38px; left: 84px; top: 316px; position: absolute; background: #DE0DB0"></div>
+  <div style="width: 136px; height: 37px; left: 79px; top: 388px; position: absolute; background: #D0EF0E"></div>
+  <div style="width: 141px; height: 42px; left: 79px; top: 457px; position: absolute; background: #D9D9D9"></div>
+  <div style="width: 125px; height: 41px; left: 164px; top: 566px; position: absolute; background: #0047FF"></div>
+  <div style="width: 177px; height: 28px; left: 98px; top: 189px; position: absolute"><span style="color: black; font-size: 20px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word"> </span><span style="color: black; font-size: 16px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">NAME</span></div>
+  <div style="width: 152px; height: 36px; left: 74px; top: 258px; position: absolute; color: black; font-size: 16px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">      GENDER</div>
+  <div style="width: 163px; height: 38px; left: 98px; top: 320px; position: absolute; color: black; font-size: 16px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">REGISTER NO</div>
+  <div style="width: 165px; height: 36px; left: 98px; top: 399px; position: absolute; color: black; font-size: 16px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">PHONE NO</div>
+  <div style="width: 155px; height: 50px; left: 94px; top: 468px; position: absolute; color: black; font-size: 16px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">DEPARTMENT</div>
+  <div style="width: 163px; height: 35px; left: 175px; top: 576px; position: absolute; color: #0B0101; font-size: 20px; font-family: Inter; font-weight: 700; word-wrap: break-word">REGISTER</div>
+</div>
 
-    e.preventDefault();
+code for ss 4:
 
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const event = document.getElementById("event").value;
-
-    const registration = {
-        name: name,
-        email: email,
-        phone: phone,
-        event: event,
-        registeredAt: new Date().toISOString()
-    };
-
-    const registrations = JSON.parse(
-        localStorage.getItem("registrations") || "[]"
-    );
-
-    registrations.push(registration);
-
-    localStorage.setItem(
-        "registrations",
-        JSON.stringify(registrations)
-    );
-
-    document.getElementById("message").textContent =
-        "Registration successful! Thank you, " + name + ".";
-
-    this.reset();
-});
-</script>
-
-</body>
-</html>
+<div style="width: 360px; height: 640px; position: relative; background-image: url(https://via.placeholder.com/360x640)">
+  <div style="width: 313px; height: 116px; left: 62px; top: 54px; position: absolute; color: #FA00FF; font-size: 48px; font-family: Inter; font-style: italic; font-weight: 300; word-wrap: break-word">THANK<br/>        YOU!</div>
+  <div style="width: 175px; height: 33px; left: 17px; top: 209px; position: absolute"><span style="color: #DE0DB0; font-size: 30px; font-family: Inter; font-weight: 600; word-wrap: break-word">C0NTACT:<br/></span><span style="color: #FF1010; font-size: 30px; font-family: Inter; font-weight: 600; word-wrap: break-word">      <br/></span></div>
+  <div style="width: 304px; height: 138px; left: 71px; top: 267px; position: absolute"><span style="color: black; font-size: 20px; font-family: Inter; font-weight: 900; word-wrap: break-word">Hariharan.A<br/></span><span style="color: #FF1010; font-size: 20px; font-family: Inter; font-weight: 600; word-wrap: break-word"><br/></span><span style="color: #080E06; font-size: 20px; font-family: Inter; font-weight: 900; word-wrap: break-word">hariharana59@gmail.com<br/></span><span style="color: black; font-size: 20px; font-family: Inter; font-weight: 600; word-wrap: break-word"><br/>9360167882<br/></span><span style="color: black; font-size: 20px; font-family: Inter; font-weight: 600; word-wrap: break-word"><br/><br/></span></div>
+</div>
+```
 
 ## OUTPUT:
-```
-Screenshot (56).png
-Screenshot (57).png
-Screenshot (55).png
-
-```
-
-
-
+![alt text](img.jpeg)
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
